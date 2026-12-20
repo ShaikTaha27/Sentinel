@@ -13,21 +13,11 @@ It combines a Python backend, a Next.js dashboard, and a Python SDK to provide a
 ### Dashboard
 ![Sentinel Dashboard](screenshots/dashboard.png)
 
-### Logs
-![Logs](screenshots/logs.png)
-
-### Metrics
-![Metrics](screenshots/metrics.png)
-
-### Traces
-![Traces](screenshots/traces.png)
-
 ### Alerts
-![Alerts](screenshots/alerts.png)
+![Sentinel Alerts](screenshots/alerts.png)
 
 ### Incidents
-![Incidents](screenshots/incidents.png)
-
+![Sentinel Incidents](screenshots/incidents.png)
 ---
 
 ## Features
