@@ -7,18 +7,17 @@ Sentinel is a full-stack observability platform designed to help developers moni
 It combines a Python backend, a Next.js dashboard, and a Python SDK to provide an integrated monitoring experience.
 
 ---
-
 ## Screenshots
 
 ### Dashboard
-![Sentinel Dashboard](screenshots/dashboard.png)
+![Sentinel Dashboard](screenshots/Dashboard.png)
 
 ### Alerts
-![Sentinel Alerts](screenshots/alerts.png)
+![Sentinel Alerts](screenshots/Alerts.png)
 
 ### Incidents
-![Sentinel Incidents](screenshots/incidents.png)
----
+![Sentinel Incidents](screenshots/Incidents.png)
+
 
 ## Features
 
